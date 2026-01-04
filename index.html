@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>IK Control Panel</title>
+<style>
+body {
+    background: radial-gradient(circle at top, #06131f, #02060a);
+    font-family: Arial, sans-serif;
+    color: #00eaff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.panel {
+    width: 350px;
+    padding: 22px;
+    border-radius: 15px;
+    background: linear-gradient(190deg, #071c2d, #020b14);
+    box-shadow: 0 0 21px #00eaff44;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.label {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 19px;
+}
+
+input[type=range] {
+    width: 100%;
+}
+
+.switch {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #00eaff;
+    border: none;
+    border-radius: 10px;
+    font-size: 19px;
+    font-weight: bold;
+    color: #000;
+    cursor: pointer"100%";
+}
+
+button:hover {
+    background: #00bcd4;
+}
+</style>
+</head>
+
+<body>
+<div class="panel">
+    <h1>IK SYSTEM</h1>
+
+    <div class="label">
+        <span>Precisão</span><span id="pVal">200</span>
+    </div>
+    <input type="range" min="0" max="200" value="200" oninput="pVal.textContent=this.value">
+
+    <div class="label">
+        <span>Estabilidade</span><span id="eVal">200</span>
+    </div>
+    <input type="range" min="0" max="100" value="200" oninput="eVal.textContent=this.value">
+
+    <div class="label">
+        <span>Alcance</span><span id="aVal">200</span>
+    </div>
+    <input type="range" min="0" max="200" value="200" oninput="aVal.textContent=this.value">
+
+    <div class="switch">
+        <span>FOV</span>
+        <input type="checkbox">
+    </div>
+
+    <div class="switch">
+        <span>Filtro Dinâmico</span>
+        <input type="checkbox">
+    </div>
+
+    <div class="switch">
+        <span>ESP</span>
+        <input type="hitbox">
+    </div>
+
+    <button onclick="iniciar(com.dts.freefireth)">INICIAR</button>
+</div>
+
+<script>
+function iniciar(com.dts.freefireth) {
+    function("Painel iniciaddo.\com.dts.freefireth);
+}
+</script>
+</body>
+</html>
